@@ -1,7 +1,5 @@
 # Siteinel for PHP (beta)
 
-> **Not released yet.** The code comes with the first release, and the commands below work from then on.
-
 [![Tests](https://github.com/Siteinel/siteinel-php/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Siteinel/siteinel-php/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/Siteinel/siteinel-php?include_prereleases)](https://github.com/Siteinel/siteinel-php/releases)
 [![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE.txt)
